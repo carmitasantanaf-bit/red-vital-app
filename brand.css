@@ -1,0 +1,8 @@
+.official-logo {
+  display: block;
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin: 6px auto 0;
+  opacity: 0.88;
+}
